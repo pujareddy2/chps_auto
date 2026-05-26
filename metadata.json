@@ -1,0 +1,6 @@
+{
+  "name": "Audit Automation",
+  "description": "Smart Client & Notice Audit Platform. Managing professional workflows, client notices, proceedings, and audit tracking through a centralized intelligent platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
